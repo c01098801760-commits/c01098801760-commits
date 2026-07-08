@@ -1,8 +1,3 @@
-## Hi there 👋
-
-<!--
-**c01098801760-commits/c01098801760-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 한규상
 
 저는 현재 성일정보고등학교 예비도제반에서
